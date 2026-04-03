@@ -7,7 +7,7 @@ const { MongoClient,ObjectId } = require('mongodb');
 const app = express();
 const port = 2006;
 // const ObjectId = mongoose.Types.ObjectId;
-const uri = "mongodb+srv://9jkRCv2eZwMykA5d:9jkRCv2eZwMykA5d@cluster0.midi5xt.mongodb.net/?retryWrites=true&w=majority";
+const uri = "mongodb url";
 const client = new MongoClient(uri);
 
 app.set('views', './templates');
